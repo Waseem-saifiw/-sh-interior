@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="SH Interior & Furniture Solutions — luxury residential interiors, corporate workspaces and bespoke furniture.">
+<meta name="theme-color" content="#10100f">
+<title>SH Interior & Furniture Solutions | Luxury Interiors</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--black:#10100f;--charcoal:#1c1b18;--gold:#c6a36b;--ivory:#f1eee7;--beige:#d8cbb8;--white:#fff;--muted:#8c8981}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:85px}
+body{font-family:Manrope,sans-serif;background:var(--black);color:var(--ivory)}
+a{text-decoration:none;color:inherit}
+button,input,textarea,select{font:inherit}
+img{width:100%;display:block;object-fit:cover}
+.container{width:min(1280px,86%);margin:auto}
+.serif{font-family:'Cormorant Garamond',serif}
+.gold{color:var(--gold)}
+.eyebrow{font-size:10px;letter-spacing:4px;color:var(--gold);font-weight:600}
+.heading{font:500 clamp(42px,6vw,76px)/1.05 'Cormorant Garamond',serif}
+header{position:fixed;z-index:100;top:0;width:100%;padding:23px 7%;display:flex;justify-content:space-between;align-items:center;transition:.4s;border-bottom:1px solid #ffffff20}
+header.scrolled{background:#10100ff5;padding-top:16px;padding-bottom:16px;backdrop-filter:blur(15px)}
+.brand{display:flex;align-items:center;gap:12px}
+.monogram{font:500 35px 'Cormorant Garamond',serif;color:var(--gold);border:1px solid #c6a36b80;width:46px;height:46px;display:grid;place-items:center}
+.brand-name{font-size:10px;letter-spacing:3px;line-height:1.7}
+.brand-name strong{display:block;font-weight:500}
+nav{display:flex;align-items:center;gap:32px}
+nav a{font-size:9px;letter-spacing:2px;color:#ddd;transition:.3s}
+nav a:hover{color:var(--gold)}
+.nav-cta{border:1px solid var(--gold);padding:14px 20px;color:var(--gold)}
+.menu{display:none;background:none;border:0;color:white;font-size:25px;cursor:pointer}
+.hero{height:100svh;min-height:680px;position:relative;display:flex;align-items:center;overflow:hidden;background:#171713}
+.hero-image{position:absolute;inset:0;background:url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=2200&q=90') center/cover;animation:heroZoom 14s ease-out forwards}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#080907df 0%,#08090785 55%,#08090730 100%)}
+@keyframes heroZoom{from{transform:scale(1.08)}to{transform:scale(1)}}
+.hero-content{position:relative;z-index:2;width:86%;max-width:1200px;margin:auto;padding-top:80px}
+.hero h1{font:400 clamp(65px,10vw,132px)/.91 'Cormorant Garamond',serif;margin:35px 0}
+.hero h1 em{color:var(--gold);font-weight:400}
+.hero-copy{font-size:12px;line-height:2.2;color:#d0cdc5;max-width:440px}
+.actions{display:flex;gap:15px;flex-wrap:wrap;margin-top:36px}
+.button{display:inline-flex;align-items:center;justify-content:center;gap:18px;padding:17px 25px;background:var(--gold);color:#14120f;font-size:9px;letter-spacing:2px;font-weight:700;transition:.3s;border:0;cursor:pointer}
+.button:hover{background:var(--ivory);transform:translateY(-3px)}
+.button.outline{background:transparent;border:1px solid #ffffff80;color:white}
+.button.outline:hover{background:var(--ivory);color:var(--black)}
+.hero-bottom{position:absolute;bottom:35px;left:7%;right:7%;z-index:3;display:flex;justify-content:space-between;font-size:8px;letter-spacing:3px;color:#ccc}
+section{padding:120px 0}
+.light{background:var(--ivory);color:var(--black)}
+.dark{background:var(--black)}
+.section-heading{margin-bottom:55px}
+.section-heading .heading{margin-top:20px}
+.section-heading p{font-size:12px;line-height:2;color:var(--muted);max-width:400px;margin-top:20px}
+.studio-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:9%;align-items:center}
+.studio-photo{height:650px;position:relative}
+.studio-photo img{height:100%}
+.photo-note{position:absolute;bottom:25px;left:25px;background:#10100fdf;color:white;padding:15px 20px;font-size:9px;letter-spacing:2px}
+.studio-text p{font-size:12px;line-height:2.3;color:#716d64;margin:25px 0}
+.studio-text .button{margin-top:10px;background:var(--black);color:white}
+.services-intro{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:60px}
+.services-intro p{font-size:11px;color:var(--muted);line-height:2;max-width:320px}
+.service-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #ffffff20;border-left:1px solid #ffffff20}
+.service{min-height:280px;padding:30px 25px;border-right:1px solid #ffffff20;border-bottom:1px solid #ffffff20;transition:.4s;position:relative}
+.service:hover{background:#26231d}
+.service-number{font-size:10px;color:var(--gold);letter-spacing:2px}
+.service h3{font:500 28px/1.1 'Cormorant Garamond',serif;margin:55px 0 15px}
+.service p{font-size:10px;line-height:2;color:#aaa69c}
+.service-arrow{position:absolute;right:25px;top:25px;color:var(--gold)}
+.portfolio-header{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:45px}
+.portfolio-header p{font-size:11px;color:#777;max-width:320px;line-height:2}
+.gallery{display:grid;grid-template-columns:1.2fr .8fr;gap:20px}
+.gallery-right{display:grid;grid-template-rows:1fr 1fr;gap:20px}
+.project{position:relative;overflow:hidden;min-height:280px;background:#27231e}
+.project img{height:100%;min-height:280px;position:absolute;inset:0;transition:transform .8s}
+.project:hover img{transform:scale(1.06)}
+.project:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,#000b)}
+.project-main{min-height:620px}
+.project-info{position:absolute;z-index:2;bottom:25px;left:28px;color:white}
+.project-info small{color:var(--gold);letter-spacing:3px;font-size:9px}
+.project-info h3{font:500 34px 'Cormorant Garamond',serif;margin-top:10px}
+.portfolio-note{font-size:9px;color:#777;margin-top:22px;letter-spacing:1px}
+.materials{background:#e6dfd3;color:#171612}
+.material-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:center}
+.material-image{height:550px;overflow:hidden}
+.material-image img{height:100%}
+.material-list{margin-top:35px}
+.material-row{display:flex;justify-content:space-between;border-bottom:1px solid #bcb4a6;padding:17px 0;font-size:11px;letter-spacing:1px}
+.material-row span:last-child{color:#9d7946}
+.philosophy{min-height:540px;display:flex;align-items:center;text-align:center;position:relative;background:url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2000&q=85') center/cover}
+.philosophy:before{content:"";position:absolute;inset:0;background:#0d0d0bd9}
+.philosophy-content{position:relative;z-index:1;width:85%;margin:auto}
+.philosophy h2{font:400 clamp(42px,7vw,80px)/1.15 'Cormorant Garamond',serif;margin-top:30px}
+.philosophy h2 em{color:var(--gold)}
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:35px;margin-top:65px}
+.process-card{border-top:1px solid var(--gold);padding-top:25px}
+.process-card span{font:500 40px 'Cormorant Garamond',serif;color:var(--gold)}
+.process-card h3{font:500 27px 'Cormorant Garamond',serif;margin:20px 0 10px}
+.process-card p{font-size:10px;line-height:2;color:#aaa}
+.why-layout{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.why-photo{height:530px}
+.why-photo img{height:100%}
+.why-list{margin-top:30px}
+.why-item{display:flex;gap:20px;padding:19px 0;border-bottom:1px solid #ffffff20}
+.why-item span{color:var(--gold);font-size:11px}
+.why-item h3{font:500 22px 'Cormorant Garamond',serif}
+.why-item p{font-size:10px;color:#999;margin-top:5px;line-height:1.8}
+.testimonials{background:#e9e3d9;color:#171612;text-align:center}
+.testimonial-quote{font:400 clamp(29px,4vw,48px)/1.3 'Cormorant Garamond',serif;max-width:780px;margin:35px auto}
+.testimonial-note{font-size:9px;color:#777;letter-spacing:2px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:100px;align-items:start}
+.contact-copy p{font-size:12px;line-height:2;color:#999;margin-top:25px;max-width:400px}
+.contact-details{margin-top:40px}
+.contact-details div{padding:15px 0;border-bottom:1px solid #ffffff20;font-size:11px;line-height:1.8;overflow-wrap:anywhere}
+.contact-details span{color:var(--gold);margin-right:10px;display:inline-block;min-width:85px}
+.contact-details a:hover{color:var(--gold)}
+.form{display:grid;gap:15px}
+.form label{font-size:9px;letter-spacing:2px;color:var(--gold);margin-top:5px}
+.form input,.form textarea,.form select{display:block;width:100%;background:transparent;border:0;border-bottom:1px solid #ffffff50;padding:15px 0;color:white;outline:none;font-size:12px;border-radius:0}
+.form input:focus,.form textarea:focus,.form select:focus{border-color:var(--gold)}
+.form select option{color:black}
+.form textarea{height:100px;resize:vertical}
+.form button{margin-top:15px}
+.form-note{font-size:9px;color:#999;line-height:1.8}
+footer{padding:50px 7%;background:#090908;border-top:1px solid #ffffff15}
+.footer-main{display:flex;justify-content:space-between;align-items:center;gap:25px}
+.footer-brand{font:500 34px 'Cormorant Garamond',serif;letter-spacing:3px}
+.footer-brand span{color:var(--gold)}
+.footer-links{display:flex;gap:25px;font-size:9px;letter-spacing:1px;color:#aaa;flex-wrap:wrap}
+.footer-links a:hover{color:var(--gold)}
+.footer-bottom{border-top:1px solid #ffffff15;margin-top:40px;padding-top:25px;display:flex;justify-content:space-between;color:#777;font-size:9px;gap:15px}
+.whatsapp{position:fixed;z-index:90;bottom:25px;right:25px;background:#c6a36b;color:#15120d;padding:16px 22px;font-size:9px;font-weight:700;letter-spacing:1px;box-shadow:0 5px 25px #0005}
+.reveal{opacity:0;transform:translateY(25px);transition:opacity .8s ease,transform .8s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+@media(max-width:900px){.container{width:88%}nav{gap:18px}nav a{font-size:8px}.service-grid{grid-template-columns:repeat(2,1fr)}.studio-grid,.material-layout,.why-layout{gap:45px}.process-grid{grid-template-columns:repeat(2,1fr)}.contact{gap:45px}}
+@media(max-width:700px){header{padding:15px 6%}.menu{display:block}nav{display:none;position:absolute;top:75px;left:0;width:100%;padding:30px 7%;background:#10100f;flex-direction:column;align-items:flex-start}nav.open{display:flex}nav a{font-size:10px}.hero{min-height:760px}.hero-content{width:88%}.hero h1{font-size:clamp(65px,15vw,95px)}.hero-bottom span:last-child{display:none}section{padding:80px 0}.studio-grid,.material-layout,.why-layout,.contact{grid-template-columns:1fr;gap:40px}.studio-photo{height:420px}.services-intro,.portfolio-header{align-items:flex-start;flex-direction:column}.gallery{grid-template-columns:1fr}.project-main{min-height:430px}.gallery-right{grid-template-columns:1fr 1fr;grid-template-rows:1fr}.project-info{left:15px;bottom:15px}.project-info h3{font-size:24px}.material-image,.why-photo{height:380px}.footer-main,.footer-bottom{align-items:flex-start;flex-direction:column}.footer-links{flex-wrap:wrap}.contact-details span{min-width:78px}}
+@media(max-width:420px){.service-grid{grid-template-columns:1fr}.process-grid{gap:25px}.hero-bottom{font-size:7px;letter-spacing:1px}.whatsapp{right:12px;bottom:12px;padding:14px 16px}.brand-name{font-size:8px;letter-spacing:2px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header id="header">
+ <a href="#home" class="brand" aria-label="SH Interior and Furniture Solutions home">
+  <span class="monogram">SH</span><span class="brand-name"><strong>INTERIOR & FURNITURE</strong> SOLUTIONS</span>
+ </a>
+ <button class="menu" id="menu" aria-label="Open navigation" aria-expanded="false">☰</button>
+ <nav id="nav" aria-label="Main navigation">
+  <a href="#home">HOME</a><a href="#studio">STUDIO</a><a href="#services">SERVICES</a><a href="#portfolio">PORTFOLIO</a><a href="#process">PROCESS</a><a href="#contact" class="nav-cta">CONSULTATION ↗</a>
+ </nav>
+</header>
+<main>
+<section class="hero" id="home">
+ <div class="hero-image" aria-hidden="true"></div>
+ <div class="hero-content">
+  <div class="eyebrow">SH INTERIOR & FURNITURE SOLUTIONS</div>
+  <h1>Beyond<br>Ordinary.<br><em>Beautifully</em><br>Designed.</h1>
+  <p class="hero-copy">We create exceptional interiors and thoughtfully crafted furniture, where architectural elegance meets everyday functionality.</p>
+  <div class="actions"><a class="button" href="#portfolio">EXPLORE OUR WORK ↗</a><a class="button outline" href="#contact">PRIVATE CONSULTATION</a></div>
+ </div>
+ <div class="hero-bottom"><span>INTERIOR ARCHITECTURE</span><span>FURNITURE & CRAFTSMANSHIP</span><span>CRAFTING SPACES. CREATING LEGACY.</span></div>
+</section>
+<section class="light" id="studio">
+ <div class="container studio-grid">
+  <div class="studio-photo reveal"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1100&q=85" alt="Contemporary luxury interior"><div class="photo-note">THE ART OF THOUGHTFUL DESIGN</div></div>
+  <div class="studio-text reveal"><div class="eyebrow">01 — THE STUDIO</div><h2 class="heading" style="margin-top:25px">Spaces with<br>character.<br><span class="gold">Design with purpose.</span></h2><p>At SH Interior & Furniture Solutions, we believe exceptional spaces are created through thoughtful design, refined materials and attention to detail.</p><p>From residential interiors to sophisticated commercial workspaces and bespoke furniture, we bring ideas into functional, beautiful environments.</p><a href="#contact" class="button">DISCOVER OUR APPROACH ↗</a></div>
+ </div>
+</section>
+<section class="dark" id="services">
+ <div class="container">
+  <div class="services-intro reveal"><div><div class="eyebrow">02 — OUR EXPERTISE</div><h2 class="heading" style="margin-top:20px">A world of possibilities.</h2></div><p>Thoughtful design. Refined materials. Complete solutions for spaces that deserve more.</p></div>
+  <div class="service-grid">
+   <article class="service reveal"><span class="service-number">01 / RESIDENTIAL</span><span class="service-arrow">↗</span><h3>Luxury Residential Interiors</h3><p>Elegant homes, refined living spaces and personalised interiors.</p></article>
+   <article class="service reveal"><span class="service-number">02 / COMMERCIAL</span><span class="service-arrow">↗</span><h3>Premium Office Interiors</h3><p>Professional environments designed around people and performance.</p></article>
+   <article class="service reveal"><span class="service-number">03 / CORPORATE</span><span class="service-arrow">↗</span><h3>Workspace Design</h3><p>Contemporary workstations, executive cabins and meeting spaces.</p></article>
+   <article class="service reveal"><span class="service-number">04 / BESPOKE</span><span class="service-arrow">↗</span><h3>Custom Furniture</h3><p>Purpose-built furniture tailored to your space and requirements.</p></article>
+   <article class="service reveal"><span class="service-number">05 / MODULAR</span><span class="service-arrow">↗</span><h3>Modular Solutions</h3><p>Practical, modern furniture systems and smart space planning.</p></article>
+   <article class="service reveal"><span class="service-number">06 / EXECUTION</span><span class="service-arrow">↗</span><h3>Project Execution</h3><p>Coordinated interior execution and on-site finishing.</p></article>
+   <article class="service reveal"><span class="service-number">07 / TURNKEY</span><span class="service-arrow">↗</span><h3>Turnkey Projects</h3><p>Integrated solutions from planning through final handover.</p></article>
+   <article class="service reveal"><span class="service-number">08 / TRANSFORMATION</span><span class="service-arrow">↗</span><h3>Renovation</h3><p>Reimagining existing environments with thoughtful improvements.</p></article>
+  </div>
+ </div>
+</section>
+<section class="light" id="portfolio">
+ <div class="container">
+  <div class="portfolio-header reveal"><div><div class="eyebrow">03 — VISUAL INSPIRATION</div><h2 class="heading" style="margin-top:20px">A study in<br>beautiful spaces.</h2></div><p>Discover the visual language of SH Interior through architectural and material inspiration.</p></div>
+  <div class="gallery">
+   <div class="project project-main reveal"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1300&q=85" alt="Luxury living space inspiration"><div class="project-info"><small>RESIDENTIAL DESIGN INSPIRATION</small><h3>Modern Living</h3></div></div>
+   <div class="gallery-right">
+    <div class="project reveal"><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=85" alt="Modern office design inspiration"><div class="project-info"><small>COMMERCIAL INSPIRATION</small><h3>Workspaces</h3></div></div>
+    <div class="project reveal"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=85" alt="Contemporary home interior inspiration"><div class="project-info"><small>INTERIOR INSPIRATION</small><h3>Refined Living</h3></div></div>
+   </div>
+  </div>
+  <p class="portfolio-note">IMAGE REFERENCES FOR DESIGN DIRECTION · NOT VERIFIED CLIENT PROJECTS</p>
+ </div>
+</section>
+<section class="materials">
+ <div class="container material-layout">
+  <div class="reveal"><div class="eyebrow">04 — MATERIAL & CRAFT</div><h2 class="heading" style="margin-top:22px">Beauty lives<br>in the details.</h2><p style="font-size:12px;line-height:2;color:#716b60;margin-top:25px">The character of a space begins with the materials that shape it. Every finish, texture and detail contributes to a thoughtful design.</p><div class="material-list"><div class="material-row"><span>NATURAL STONE</span><span>01</span></div><div class="material-row"><span>WALNUT & WOOD VENEERS</span><span>02</span></div><div class="material-row"><span>BRUSHED METALS</span><span>03</span></div><div class="material-row"><span>GLASS & MARBLE</span><span>04</span></div><div class="material-row"><span>FINE UPHOLSTERY</span><span>05</span></div></div></div>
+  <div class="material-image reveal"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85" alt="Natural materials and luxury interior finishes"></div>
+ </div>
+</section>
+<section class="philosophy"><div class="philosophy-content reveal"><div class="eyebrow">OUR DESIGN PHILOSOPHY</div><h2>True luxury is not about excess.<br>It is about <em>perfection in every detail.</em></h2></div></section>
+<section class="dark" id="process">
+ <div class="container"><div class="eyebrow">05 — OUR APPROACH</div><h2 class="heading" style="margin-top:20px">From vision<br>to reality.</h2><div class="process-grid">
+  <article class="process-card reveal"><span>01</span><h3>Discover</h3><p>Understanding your vision, lifestyle, requirements and budget.</p></article>
+  <article class="process-card reveal"><span>02</span><h3>Design</h3><p>Developing layouts, design concepts and material palettes.</p></article>
+  <article class="process-card reveal"><span>03</span><h3>Execute</h3><p>Bringing the approved design to life through coordinated execution.</p></article>
+  <article class="process-card reveal"><span>04</span><h3>Deliver</h3><p>Completing your space with attention to quality and detail.</p></article>
+ </div></div>
+</section>
+<section class="light">
+ <div class="container why-layout">
+  <div class="why-photo reveal"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1100&q=85" alt="Luxury architectural interior"></div>
+  <div class="reveal"><div class="eyebrow">06 — THE SH DIFFERENCE</div><h2 class="heading" style="margin-top:20px">Thoughtfully<br>created. Carefully<br><span class="gold">executed.</span></h2>
+   <div class="why-list">
+    <div class="why-item"><span>01</span><div><h3>Personalised Solutions</h3><p>Design decisions aligned with your needs.</p></div></div>
+    <div class="why-item"><span>02</span><div><h3>Material & Finish Focus</h3><p>Carefully selected materials and attention to finishing.</p></div></div>
+    <div class="why-item"><span>03</span><div><h3>Integrated Solutions</h3><p>Interior design, furniture and execution under one roof.</p></div></div>
+    <div class="why-item"><span>04</span><div><h3>Attention to Detail</h3><p>Thoughtful planning and careful finishing at every stage.</p></div></div>
+   </div>
+  </div>
+ </div>
+</section>
+<section class="testimonials"><div class="container"><div class="eyebrow">THE SH EXPERIENCE</div><h2 class="testimonial-quote">Every space begins with a vision. Let's create something exceptional together.</h2><div class="testimonial-note">YOUR SPACE. YOUR VISION. OUR CRAFT.</div></div></section>
+<section class="dark" id="contact">
+ <div class="container contact">
+  <div class="contact-copy reveal"><div class="eyebrow">07 — BEGIN YOUR PROJECT</div><h2 class="heading" style="margin-top:22px">Let's create<br>something <span class="gold">remarkable.</span></h2><p>Tell us about your space, ideas and requirements. Our team will connect with you to discuss your project.</p>
+   <div class="contact-details">
+    <div><span>PHONE</span><a href="tel:+919810929490">+91 9810929490</a></div>
+    <div><span>WHATSAPP</span><a href="https://wa.me/919810929490" target="_blank" rel="noopener">Chat with us ↗</a></div>
+    <div><span>EMAIL</span><a href="mailto:Saleemhussain9810@gmail.com">Saleemhussain9810@gmail.com</a></div>
+    <div><span>LOCATION</span><a href="https://maps.app.goo.gl/qVVPp5VjzWkruiNF6" target="_blank" rel="noopener">Get Directions ↗</a></div>
+   </div>
+  </div>
+  <form class="form reveal" id="enquiryForm">
+   <label for="fullName">FULL NAME</label><input id="fullName" name="name" type="text" placeholder="Your full name" autocomplete="name" required>
+   <label for="phone">PHONE NUMBER</label><input id="phone" name="phone" type="tel" placeholder="+91" autocomplete="tel" required>
+   <label for="email">EMAIL ADDRESS</label><input id="email" name="email" type="email" placeholder="Your email address" autocomplete="email">
+   <label for="location">PROJECT LOCATION</label><input id="location" name="location" type="text" placeholder="City / Location">
+   <label for="category">PROJECT CATEGORY</label><select id="category" name="category" required><option value="">Select project category</option><option>Residential Interior</option><option>Office Interior</option><option>Commercial Interior</option><option>Custom Furniture</option><option>Modular Furniture</option><option>Renovation</option><option>Turnkey Project</option><option>Other</option></select>
+   <label for="budget">ESTIMATED BUDGET</label><select id="budget" name="budget"><option value="">Select estimated budget</option><option>Below ₹1 Lakh</option><option>₹1 Lakh – ₹5 Lakh</option><option>₹5 Lakh – ₹10 Lakh</option><option>₹10 Lakh – ₹25 Lakh</option><option>₹25 Lakh – ₹50 Lakh</option><option>Above ₹50 Lakh</option><option>Not decided yet</option></select>
+   <label for="details">TELL US ABOUT YOUR PROJECT</label><textarea id="details" name="details" placeholder="Describe your requirements..." required></textarea>
+   <button class="button" type="submit">SEND ENQUIRY VIA WHATSAPP ↗</button>
+   <p class="form-note">Your enquiry will open in WhatsApp. Please review and press Send to share it with us.</p>
+  </form>
+ </div>
+</section>
+</main>
+<footer>
+ <div class="footer-main">
+  <div><div class="footer-brand">SH <span>ATELIER</span></div><div style="font-size:9px;letter-spacing:2px;color:#999;margin-top:8px">INTERIOR & FURNITURE SOLUTIONS</div></div>
+  <div class="footer-links"><a href="#home">HOME</a><a href="#services">SERVICES</a><a href="#portfolio">PORTFOLIO</a><a href="#contact">CONTACT</a><a href="mailto:Saleemhussain9810@gmail.com">EMAIL US</a></div>
+ </div>
+ <div class="footer-bottom"><span>© 2026 SH Interior & Furniture Solutions. All Rights Reserved.</span><span>CRAFTING SPACES. CREATING LEGACY.</span></div>
+</footer>
+<a class="whatsapp" href="https://wa.me/919810929490" target="_blank" rel="noopener" aria-label="Chat with SH Interior on WhatsApp">WHATSAPP ↗</a>
+<script>
+const header=document.getElementById('header');
+const menu=document.getElementById('menu');
+const nav=document.getElementById('nav');
+window.addEventListener('scroll',()=>header.classList.toggle('scrolled',window.scrollY>40),{passive:true});
+menu.addEventListener('click',()=>{
+ const open=nav.classList.toggle('open');
+ menu.setAttribute('aria-expanded',String(open));
+ menu.setAttribute('aria-label',open?'Close navigation':'Open navigation');
+ menu.textContent=open?'×':'☰';
+});
+nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{
+ nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Open navigation');menu.textContent='☰';
+}));
+if('IntersectionObserver' in window){
+ const observer=new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target);}});
+ },{threshold:.12});
+ document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+}else{document.querySelectorAll('.reveal').forEach(el=>el.classList.add('visible'));}
+document.getElementById('enquiryForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const value=id=>document.getElementById(id).value.trim();
+ const message=`*NEW PROJECT ENQUIRY*
+*SH Interior & Furniture Solutions*
+
+*Name:* ${value('fullName')}
+*Phone:* ${value('phone')}
+*Email:* ${value('email')||'Not provided'}
+*Location:* ${value('location')||'Not provided'}
+*Project Category:* ${value('category')}
+*Estimated Budget:* ${value('budget')||'Not decided'}
+*Project Details:* ${value('details')}`;
+ const url='https://wa.me/919810929490?text='+encodeURIComponent(message);
+ window.open(url,'_blank','noopener');
+});
+</script>
+</body>
+</html>
