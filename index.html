@@ -51,7 +51,12 @@ nav a:hover{color:var(--gold)}
 .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#080907df 0%,#08090785 55%,#08090730 100%)}
 @keyframes heroZoom{from{transform:scale(1.08)}to{transform:scale(1)}}
 .hero-content{position:relative;z-index:2;width:86%;max-width:1200px;margin:auto;padding-top:80px}
-.hero h1{font:400 clamp(65px,10vw,132px)/.91 'Cormorant Garamond',serif;margin:35px 0}
+.hero h1{
+  font:400 clamp(38px,6vw,88px)/1 'Cormorant Garamond',serif;
+  margin:35px 0;
+  max-width:100%;
+  overflow-wrap:break-word;
+}
 .hero h1 em{color:var(--gold);font-weight:400}
 .hero-copy{font-size:12px;line-height:2.2;color:#d0cdc5;max-width:440px}
 .actions{display:flex;gap:15px;flex-wrap:wrap;margin-top:36px}
